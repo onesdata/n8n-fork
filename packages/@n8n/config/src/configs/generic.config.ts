@@ -22,4 +22,7 @@ export class GenericConfig {
 	 */
 	@Env('N8N_GRACEFUL_SHUTDOWN_TIMEOUT')
 	gracefulShutdownTimeout: number = 30;
+
+	@Env('AIT_PROJECT_STAGE')
+	aitProjectStage: 'prod' | 'staging' | 'test' | 'local' = 'local';
 }
